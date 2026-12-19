@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=00C2FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Ahmed+%F0%9F%91%8B;Full-Stack+Web+Developer;React+%2B+TypeScript+%2B+PHP%2FLaravel;I+build+Arabic+RTL+web+apps+that+ship" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=900&color=00C2FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Ahmed+Mahmoud%F0%9F%91%8B;Full-Stack+Web+Developer;React+%2B+TypeScript+%2B+PHP%2FLaravel;I+build+Arabic+RTL+web+apps+that+ship" alt="Typing SVG" />
 
 ### Full-Stack Web Developer · Cairo, Egypt
 I build complete web products: Arabic RTL interfaces, real backends, and payments that work in Egypt.
