@@ -7,7 +7,7 @@
 ### Full-Stack Web Developer · Cairo, Egypt
 I build complete web products: Arabic RTL interfaces, real backends, and payments that work in Egypt.
 
-<a href="https://github.com/HamadaCoding?tab=repositories"><img src="https://img.shields.io/badge/Test-00C2FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/HamadaCoding?tab=repositories"><img src="https://img.shields.io/badge/Projects-00C2FF?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
